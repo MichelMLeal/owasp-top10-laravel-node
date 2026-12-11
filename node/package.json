@@ -1,0 +1,17 @@
+{
+  "name": "owasp-top10-node",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.13"
+  },
+  "scripts": {
+    "test": "node --test",
+    "auditar": "node src/a03-cadeia-de-suprimentos.js && npm audit --audit-level=high"
+  },
+  "dependencies": {
+    "express": "5.3.0",
+    "express-rate-limit": "8.7.6",
+    "helmet": "9.0.0"
+  }
+}
